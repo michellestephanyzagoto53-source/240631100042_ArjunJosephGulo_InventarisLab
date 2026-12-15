@@ -5,9 +5,9 @@ Dibuat untuk **UAS Pemrograman CMS — Gasal 2026/2027**, Pendidikan Informatika
 
 | | |
 |---|---|
-| Nama | _(isi nama kamu)_ |
-| NIM | _(isi NIM kamu)_ |
-| Kelas | _(5B / 5C)_ |
+| Nama | _(Arjun Joseph Gulo)_ |
+| NIM | _(240631100042)_ |
+| Kelas | _(5B)_ |
 | Tema | (a) Aplikasi Inventaris Laboratorium |
 
 ## Teknologi
@@ -27,29 +27,6 @@ Dibuat untuk **UAS Pemrograman CMS — Gasal 2026/2027**, Pendidikan Informatika
 - Pesan berhasil/gagal setelah tambah, ubah, dan hapus (flashdata)
 - Fitur tambahan: pencarian, filter kategori, pagination
 - Tampilan responsif (bisa dipakai di HP)
-
-## Cara Instalasi (XAMPP)
-
-1. **Salin folder aplikasi**
-   Ekstrak ZIP, lalu salin folder `inventaris_lab` ke `C:\xampp\htdocs\`
-   sehingga menjadi `C:\xampp\htdocs\inventaris_lab\`.
-2. **Jalankan XAMPP**: buka XAMPP Control Panel, klik **Start** pada **Apache** dan **MySQL**.
-3. **Import database**
-   - Buka `http://localhost/phpmyadmin`
-   - Klik tab **Import** (di menu atas, tanpa memilih database apa pun)
-   - Klik **Choose File / Pilih File**, pilih `inventaris_lab/database/db_inventaris_lab.sql`
-   - Klik **Import** di bagian bawah
-   - Database `db_inventaris_lab` (tabel `kategori` dan `barang`) akan dibuat otomatis beserta data contohnya.
-4. **Cek konfigurasi database** di `application/config/database.php`:
-   ```php
-   'hostname' => 'localhost',
-   'username' => 'root',
-   'password' => '',          // isi jika MySQL kamu memakai password
-   'database' => 'db_inventaris_lab',
-   ```
-5. **Buka aplikasi**: `http://localhost/inventaris_lab/`
-
-> Nama folder boleh diganti (misalnya `NIM_Nama_InventarisLab`); `base_url` sudah otomatis menyesuaikan.
 
 ## Struktur Database
 
@@ -117,10 +94,6 @@ application/
 | `/index.php/barang/detail/{id}` | Detail barang |
 | `/index.php/barang/hapus/{id}` | Hapus barang (POST) |
 | `/index.php/kategori` | Daftar kategori, tambah/edit/hapus |
-
-## Catatan Teknis
-- File di folder `system/` adalah CodeIgniter 3.1.13 bawaan, dengan sedikit penyesuaian agar tidak muncul pesan *deprecated* di PHP 8.2+: atribut `#[\AllowDynamicProperties]` pada class inti, dan perbaikan kecil di `system/libraries/Pagination.php`.
-- Data di database hanya data contoh (dummy).
 
 ## Sumber & Bantuan
 - CodeIgniter 3 — https://codeigniter.com/userguide3/
